@@ -1,0 +1,28 @@
+@import "../../core/colors.css";
+
+:root {
+    --swm-palette-heading-0: white;
+    --swm-palette-heading-1: #1e5397;
+    --swm-palette-heading-2: #376db6;
+    --swm-palette-heading-3: #4ca2da;
+    --swm-palette-heading-4: #91d8f4;
+    --swm-palette-heading-5: #91a9cd;
+    --swm-palette-heading-6: #9cb2d2;
+
+    --swm-palette-text-0: black;
+    --swm-palette-text-1: white;
+    --swm-palette-text-2: lightgray;
+    --swm-palette-text-3: gray;
+    --swm-palette-text-4: lightpink;
+    --swm-palette-text-5: crimson;
+    --swm-palette-text-6: red;
+    --swm-palette-text-7: lightcyan;
+    --swm-palette-text-8: #1bc7c7;
+    --swm-palette-text-9: #bdfcc9;
+
+    --swm-palette-surface-1: gray;
+    --swm-palette-surface-2: darkgray;
+    --swm-palette-surface-3: lightgray;
+    --swm-palette-surface-4: white;
+    --swm-palette-surface-5: white;
+}

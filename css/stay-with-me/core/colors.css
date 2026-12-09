@@ -1,0 +1,27 @@
+/* Semantic colors are shared by every platform adapter. */
+:root {
+    --swm-color-primary: var(--swm-palette-heading-1);
+    --swm-color-canvas: var(--swm-palette-surface-3);
+    --swm-color-surface: var(--swm-palette-surface-5);
+    --swm-color-sidebar: var(--swm-palette-surface-1);
+    --swm-color-header-surface: var(--swm-palette-surface-2);
+    --swm-color-foreground: var(--swm-palette-text-0);
+    --swm-color-background: var(--swm-palette-text-1);
+    --swm-color-border: var(--swm-palette-text-2);
+    --swm-color-muted: var(--swm-palette-text-3);
+    --swm-color-emphasis: var(--swm-palette-text-6);
+    --swm-color-underline: var(--swm-palette-text-7);
+    --swm-color-selection: var(--swm-palette-text-8);
+    --swm-color-highlight: var(--swm-palette-text-9);
+    --swm-color-heading-text: var(--swm-palette-heading-0);
+    --swm-color-heading-1: var(--swm-palette-heading-1);
+    --swm-color-heading-2: var(--swm-palette-heading-2);
+    --swm-color-heading-3: var(--swm-palette-heading-3);
+    --swm-color-heading-4: var(--swm-palette-heading-4);
+    --swm-color-heading-5: var(--swm-palette-heading-5);
+    --swm-color-heading-6: var(--swm-palette-heading-6);
+    --swm-color-code-text: var(--swm-color-foreground);
+    --swm-color-code-background: var(--swm-color-border);
+    --swm-color-code-block-background: var(--swm-color-code-background);
+    --swm-color-table-hover: var(--swm-color-heading-2);
+}

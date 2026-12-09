@@ -1,0 +1,30 @@
+@import "../../core/colors.css";
+
+:root {
+    --swm-palette-heading-0: #111827;
+    --swm-palette-heading-1: #42b883;
+    --swm-palette-heading-2: #52cc9a;
+    --swm-palette-heading-3: #79d8b1;
+    --swm-palette-heading-4: #a0e4c8;
+    --swm-palette-heading-5: #c8f0df;
+    --swm-palette-heading-6: #e6f7f0;
+
+    --swm-palette-text-0: #111827;
+    --swm-palette-text-1: #ffffff;
+    --swm-palette-text-2: #e5e7eb;
+    --swm-palette-text-3: #6b7280;
+    --swm-palette-text-4: #b91c1c;
+    --swm-palette-text-5: #dc2626;
+    --swm-palette-text-6: #ef4444;
+    --swm-palette-text-7: #bbf7d0;
+    --swm-palette-text-8: #6ee7b7;
+    --swm-palette-text-9: #a7f3d0;
+
+    --swm-palette-surface-1: #f3f4f6;
+    --swm-palette-surface-2: #e5e7eb;
+    --swm-palette-surface-3: #e5e7eb;
+    --swm-palette-surface-4: #f9fafb;
+    --swm-palette-surface-5: #ffffff;
+
+    --swm-color-table-hover: #ffe60051;
+}

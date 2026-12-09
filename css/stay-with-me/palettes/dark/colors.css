@@ -1,0 +1,38 @@
+@import "../../core/colors.css";
+
+:root {
+    --swm-palette-heading-0: #f9fafb;
+    --swm-palette-heading-1: #42b883;
+    --swm-palette-heading-2: #3aa373;
+    --swm-palette-heading-3: #318c64;
+    --swm-palette-heading-4: #297555;
+    --swm-palette-heading-5: #215e46;
+    --swm-palette-heading-6: #1a4937;
+
+    --swm-palette-text-0: #f9fafb;
+    --swm-palette-text-1: #020617;
+    --swm-palette-text-2: #111827;
+    --swm-palette-text-3: #9ca3af;
+    --swm-palette-text-4: #fecaca;
+    --swm-palette-text-5: #f97373;
+    --swm-palette-text-6: #f87171;
+    --swm-palette-text-7: #22c55e;
+    --swm-palette-text-8: #10b981;
+    --swm-palette-text-9: #4ade80;
+
+    --swm-palette-surface-1: #0f172a;
+    --swm-palette-surface-2: #0f172a;
+    --swm-palette-surface-3: #0f172a;
+    --swm-palette-surface-4: #0f172a;
+    --swm-palette-surface-5: #1d293d;
+
+    --swm-color-heading-1: var(--swm-palette-heading-3);
+    --swm-color-heading-2: var(--swm-palette-heading-4);
+    --swm-color-heading-3: var(--swm-palette-heading-5);
+    --swm-color-heading-4: var(--swm-palette-heading-6);
+    --swm-color-heading-5: var(--swm-palette-heading-6);
+    --swm-color-heading-6: var(--swm-palette-heading-6);
+    --swm-color-code-background: #475569;
+    --swm-color-code-block-background: #475569;
+    --swm-color-table-hover: #069ea68e;
+}

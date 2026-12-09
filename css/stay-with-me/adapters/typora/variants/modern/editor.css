@@ -1,0 +1,65 @@
+:root {
+    --text-area-max-width: 100%;
+}
+
+code,
+.md-fences {
+    font-style: italic;
+}
+
+.window .sidebar {
+    background-color: var(--scope-sidebar-color);
+    color: var(--sidebar-text-color);
+}
+
+.window .window-content {
+    background-color: var(--scope-text-color);
+    color: var(--text-color);
+}
+
+.ty-preferences .window-header {
+    background-color: var(--scope-header-color);
+    color: var(--text-color);
+    border-bottom: 1px solid var(--li-underline-color);
+    box-shadow: none;
+}
+
+.ty-preferences .window-header .window-title {
+    color: inherit;
+}
+
+.ty-preferences .nav-group-item {
+    color: var(--sidebar-text-color);
+}
+
+.ty-preferences .nav-group-item.active {
+    background-color: var(--scope-text-color);
+    color: var(--text-color);
+}
+
+.ty-preferences .export-detail,
+.ty-preferences .export-items-list-control {
+    background-color: var(--scope-text-color);
+    color: var(--text-color);
+    border: 1px solid var(--li-underline-color);
+    border-radius: 4px;
+}
+
+.ty-preferences input[type="text"],
+.ty-preferences input[type="number"],
+.ty-preferences input[type="password"],
+.ty-preferences input[type="email"],
+.ty-preferences select,
+.ty-preferences textarea {
+    background-color: var(--scope-text-color);
+    color: var(--text-color);
+    border: 1px solid var(--li-underline-color);
+}
+
+.ty-preferences input[type="text"]::placeholder,
+.ty-preferences input[type="number"]::placeholder,
+.ty-preferences input[type="password"]::placeholder,
+.ty-preferences input[type="email"]::placeholder,
+.ty-preferences textarea::placeholder {
+    color: var(--table-text-color);
+}

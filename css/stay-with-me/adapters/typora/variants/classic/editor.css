@@ -1,0 +1,8 @@
+:root {
+    --text-area-max-width: 1500px;
+}
+
+code,
+.md-fences {
+    font-style: normal;
+}
