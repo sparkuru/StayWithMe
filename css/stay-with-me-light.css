@@ -4,3 +4,9 @@
 @import "stay-with-me/adapters/typora/shared/editor.css";
 @import "stay-with-me/adapters/typora/variants/modern/fonts.css";
 @import "stay-with-me/adapters/typora/variants/modern/editor.css";
+
+:root {
+    --select-text-font-color: var(--text-color);
+    --table-border-color: var(--swm-color-border);
+    --setting-menu-item-active-bg-color: var(--swm-ink);
+}

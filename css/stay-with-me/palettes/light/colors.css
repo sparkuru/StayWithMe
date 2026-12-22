@@ -1,30 +1,41 @@
 @import "../../core/colors.css";
 
+/* HYW signature palette v01 */
 :root {
-    --swm-palette-heading-0: #111827;
-    --swm-palette-heading-1: #42b883;
-    --swm-palette-heading-2: #52cc9a;
-    --swm-palette-heading-3: #79d8b1;
-    --swm-palette-heading-4: #a0e4c8;
-    --swm-palette-heading-5: #c8f0df;
-    --swm-palette-heading-6: #e6f7f0;
+    --swm-iris: #51446F;
+    --swm-ink: #29243D;
+    --swm-wisteria: #AC98C8;
+    --swm-garnet: #782D46;
+    --swm-ivory: #F4F0EA;
+    --swm-smoke: #75628F;
+    --swm-silver: #B9B9C2;
 
-    --swm-palette-text-0: #111827;
-    --swm-palette-text-1: #ffffff;
-    --swm-palette-text-2: #e5e7eb;
-    --swm-palette-text-3: #6b7280;
-    --swm-palette-text-4: #b91c1c;
-    --swm-palette-text-5: #dc2626;
-    --swm-palette-text-6: #ef4444;
-    --swm-palette-text-7: #bbf7d0;
-    --swm-palette-text-8: #6ee7b7;
-    --swm-palette-text-9: #a7f3d0;
+    --swm-palette-heading-0: var(--swm-ivory);
+    --swm-palette-heading-1: var(--swm-iris);
+    --swm-palette-heading-2: var(--swm-smoke);
+    --swm-palette-heading-3: var(--swm-wisteria);
+    --swm-palette-heading-4: #CEC1D8;
+    --swm-palette-heading-5: #DFD6E0;
+    --swm-palette-heading-6: #EAE5E7;
 
-    --swm-palette-surface-1: #f3f4f6;
-    --swm-palette-surface-2: #e5e7eb;
-    --swm-palette-surface-3: #e5e7eb;
-    --swm-palette-surface-4: #f9fafb;
-    --swm-palette-surface-5: #ffffff;
+    --swm-palette-text-0: var(--swm-ink);
+    --swm-palette-text-1: var(--swm-ivory);
+    --swm-palette-text-2: var(--swm-silver);
+    --swm-palette-text-3: var(--swm-smoke);
+    --swm-palette-text-4: var(--swm-garnet);
+    --swm-palette-text-5: var(--swm-garnet);
+    --swm-palette-text-6: var(--swm-garnet);
+    --swm-palette-text-7: #E4DAE7;
+    --swm-palette-text-8: var(--swm-wisteria);
+    --swm-palette-text-9: #EAD0D6;
 
-    --swm-color-table-hover: #ffe60051;
+    --swm-palette-surface-1: #EAE5E7;
+    --swm-palette-surface-2: #DFD6E0;
+    --swm-palette-surface-3: var(--swm-ivory);
+    --swm-palette-surface-4: #EEE9E8;
+    --swm-palette-surface-5: var(--swm-ivory);
+
+    --swm-color-code-background: #E4DAE7;
+    --swm-color-code-block-background: #EAE5E7;
+    --swm-color-table-hover: var(--swm-iris);
 }

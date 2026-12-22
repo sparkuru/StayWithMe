@@ -2,10 +2,6 @@
     --text-area-max-width: 100%;
 }
 
-code,
-.md-fences {
-    font-style: italic;
-}
 
 .window .sidebar {
     background-color: var(--scope-sidebar-color);

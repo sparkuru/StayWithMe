@@ -1,12 +1,12 @@
 :root {
-    --text-font-family: "LXGW WenKai Mono", "Kaiti SC", "STKaiti", "KaiTi", serif;
+    --text-font-family: system-ui, sans-serif;
     --header-font-family: var(--text-font-family);
-    --code-font-family: "LXGW WenKai Mono", "SFMono-Regular", "Menlo", "Consolas", "Liberation Mono", monospace;
+    --code-font-family: ui-monospace, monospace;
     font-family: var(--text-font-family);
-    --toc-font-family: var(--header-font-family);
+    --toc-font-family: var(--text-font-family);
     --sidebar-font-family: var(--text-font-family);
-    --setting-menu-font-family: var(--header-font-family);
+    --setting-menu-font-family: var(--text-font-family);
     --setting-content-font-family: var(--text-font-family);
-    --preferences-menu-font-family: var(--header-font-family);
+    --preferences-menu-font-family: var(--text-font-family);
     --preferences-content-font-family: var(--text-font-family);
 }

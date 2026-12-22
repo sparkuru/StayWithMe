@@ -1,9 +1,9 @@
 /* 页面 基础配置 */
 :root {
     /*基础字体大小*/
-    font-size: 16px;
+    font-size: 18px;
     /*控制单词如何被拆分换行。normal | break-all | keep-all*/
-    --word-break-mode: break-all;
+    --word-break-mode: normal;
     /*控制长度超过一行的单词是否被拆分换行。normal | break-word */
     --overflow-wrap-mode: break-word;
 }
@@ -35,13 +35,15 @@ body {
     font-size: 1.1em;
     color: var(--text-color);
     /*页面文本域宽度*/
+    box-sizing: border-box;
+    margin-inline: auto;
     max-width: var(--text-area-max-width);
-    line-height: 1.6;
+    line-height: 1.8;
     word-spacing: 0;
     letter-spacing: 0;
     word-break: var(--word-break-mode);
     overflow-wrap: var(--overflow-wrap-mode);
-    text-align: justify;
+    text-align: start;
     margin-bottom: 20em;
 }
 
@@ -104,8 +106,8 @@ code {
     color: var(--code-text-color);
     background-color: var(--code-bg-color);
     font-family: var(--code-font-family);
-    font-size: 0.8em;
-    padding: 2px 7px 2px 3px;
+    font-size: 0.92em;
+    padding: 0.12em 0.35em;
     border-radius: 3px;
     margin: 2px;
 }
@@ -117,8 +119,9 @@ code {
     color: var(--code-text-color);
     background-color: var(--code-area-bg-color);
     font-family: var(--code-font-family);
-    font-size: 0.8em;
-    padding: 2px 7px 2px 3px;
+    font-size: 0.92em;
+    padding: 0.9em 1.1em;
+    line-height: 1.55;
     border-radius: 3px;
     margin: 2px;
 }
@@ -126,11 +129,12 @@ code {
 
 /*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
 /*header 样式设置*/
-h1, h2, h3, h4, h5, h6 {
-    font-weight: normal;
+#write :is(h1, h2, h3, h4, h5, h6) {
     font-family: var(--header-font-family);
-    padding: 3px;
-    border-radius: 4px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 1.2em 0 0.45em;
+    color: var(--text-color);
 }
 
 #write h1 {
@@ -138,36 +142,28 @@ h1, h2, h3, h4, h5, h6 {
     background-color: var(--h1-bg-color);
     font-size: 2em;
     text-align: center;
+    border-radius: 6px;
+    padding: 0.3em 0.5em;
+    margin-top: 0;
 }
 
 #write h2 {
-    color: var(--header-text-color);
-    background-color: var(--h2-bg-color);
-    font-size: 1.8em;
+    font-size: 1.55em;
+    border-left: 0.16em solid var(--h2-bg-color);
+    padding-left: 0.45em;
 }
 
 #write h3 {
-    color: var(--header-text-color);
-    background-color: var(--h3-bg-color);
-    font-size: 1.6em;
+    color: var(--primary-color);
+    font-size: 1.3em;
 }
 
-#write h4 {
-    color: var(--header-text-color);
-    background-color: var(--h4-bg-color);
-    font-size: 1.4em;
-}
+#write h4 { font-size: 1.15em; }
+#write h5 { font-size: 1.05em; }
+#write h6 { font-size: 1em; font-weight: 500; }
 
-#write h5 {
-    color: var(--header-text-color);
-    background-color: var(--h5-bg-color);
-    font-size: 1.2em;
-}
-
-#write h6 {
-    color: var(--header-text-color);
-    background-color: var(--h6-bg-color);
-    font-size: 1.1em;
+#write :is(h1, h2, h3, h4, h5) + :is(h2, h3, h4, h5, h6) {
+    margin-top: 0.55em;
 }
 
 
@@ -196,24 +192,9 @@ th:hover .td-span, tr:hover .td-span {
 
 /*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
 /*列表样式设置*/
-#write li {
-    text-decoration-line: underline;
-    text-decoration-color: var(--li-underline-color);
-}
-
 #write li::marker {
     color: var(--primary-color);
 }
-
-/*FIXME li 整行下划线方案 */
-li p .md-plain {
-    /*display: block;*/
-    /*border-bottom: 1px solid red;*/
-    /*height: 22px;*/
-    /*margin: 12px 0;*/
-    /* margin:   li里面的下划线位置*/
-}
-
 
 /*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
 /*引用样式设置*/
@@ -232,14 +213,16 @@ li p .md-plain {
 
 /*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
 /*TOC 目录属性设置*/
-.md-toc {
+#write .md-toc {
     font-family: var(--toc-font-family);
-    font-size: 0.8em;
+    font-size: 0.95em;
+    line-height: 1.55;
     color: var(--toc-text-color);
-    background-color: var(--toc-bg-color);
-    border-radius: 3px;
-    margin: 3px;
+    border-left: 2px solid var(--swm-color-border);
+    padding-left: 1em;
+    margin: 1.2em 0;
 }
+
 
 
 /*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
