@@ -1,0 +1,39 @@
+@import "../../shared/colors.css";
+@import "../../shared/fonts.css";
+@import "../../shared/editor.css";
+@import "../modern/fonts.css";
+@import "../modern/editor.css";
+
+:root {
+    color-scheme: var(--swm-firefly-scheme);
+    --bg-color: var(--scope-text-color);
+    --side-bar-bg-color: var(--scope-sidebar-color);
+    --control-text-color: var(--swm-color-muted);
+    --control-text-hover-color: var(--text-color);
+    --item-hover-bg-color: var(--swm-color-header-surface);
+    --item-hover-text-color: var(--text-color);
+    --active-file-bg-color: var(--swm-color-header-surface);
+    --active-file-text-color: var(--primary-color);
+    --active-file-border-color: var(--primary-color);
+    --setting-menu-bg-color: var(--scope-sidebar-color);
+    --setting-menu-item-hover-bg-color: var(--item-hover-bg-color);
+    --table-border-color: var(--swm-color-border);
+    --select-text-font-color: var(--swm-firefly-selected-text);
+    --search-hit-bg-color: var(--swm-color-highlight);
+    --strong-bg-color: transparent;
+    --italic-bg-color: transparent;
+    --deleteline-bg-color: transparent;
+    --deleteline-text-color: var(--swm-color-muted);
+}
+
+#write ::selection {
+    background-color: var(--select-text-bg-color);
+    color: var(--select-text-font-color);
+}
+
+#write a { color: var(--swm-color-link); }
+#write .md-fences code { background-color: transparent; color: inherit; }
+#write .md-fences .cm-comment { color: var(--swm-color-muted); }
+#write .md-fences :is(.cm-keyword, .cm-tag, .cm-operator) { color: var(--primary-color); }
+#write .md-fences :is(.cm-string, .cm-string-2) { color: var(--swm-color-link); }
+#write .md-fences :is(.cm-number, .cm-atom) { color: var(--swm-color-emphasis); }

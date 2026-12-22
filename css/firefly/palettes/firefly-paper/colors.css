@@ -1,0 +1,18 @@
+@import "../firefly.css";
+
+:root {
+    --swm-firefly-scheme: light;
+    --swm-firefly-canvas: #f4ecdd;
+    --swm-firefly-surface: #fbf7ee;
+    --swm-firefly-subtle: #f4ecdd;
+    --swm-firefly-code: #ebe0cc;
+    --swm-firefly-ink: #2c241f;
+    --swm-firefly-muted: #6b594b;
+    --swm-firefly-command: #97452f;
+    --swm-color-link: #97452f;
+    --swm-firefly-warning: #8a5a00;
+    --swm-firefly-border: #c6b398;
+    --swm-firefly-highlight: #ebe0cc;
+    --swm-firefly-selection: var(--swm-firefly-highlight);
+    --swm-firefly-selected-text: var(--swm-firefly-ink);
+}

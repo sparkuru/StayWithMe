@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StayWithMe · 主题预览</title>
+<link id="theme" rel="stylesheet" href="../../css/stay-with-me-light.css">
+<style>
+    body { margin: 0; background-color: var(--swm-color-surface, #e7e9ec); }
+    .toolbar {
+        position: sticky; top: 0; z-index: 1;
+        background: var(--bg-color, var(--swm-color-surface));
+        color: var(--text-color);
+        border-bottom: 1px solid var(--swm-color-border, #ddd);
+        font: 15px system-ui, sans-serif;
+    }
+    .controls {
+        display: flex; align-items: center; justify-content: space-between;
+        max-width: 48rem; margin: auto; padding: 12px 4vw; gap: 8px;
+    }
+    select {
+        font: inherit; color: inherit; background: inherit;
+        border: 1px solid var(--swm-color-border, #aaa);
+        border-radius: 6px; padding: 7px 12px; max-width: 65vw;
+    }
+    option { background: var(--bg-color, var(--swm-color-surface)); }
+    main { max-width: 48rem; margin: auto; padding: 0 4vw; }
+    main #write { margin-block: 2rem 4rem; overflow-wrap: anywhere; }
+    pre { overflow: auto; }
+    pre code { color: inherit; background: transparent; padding: 0; margin: 0; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .4em; }
+    h2 { scroll-margin-top: 5rem; }
+    .md-toc { display: flex; flex-wrap: wrap; gap: .5em 1em; }
+    @media print { .toolbar { display: none; } main { padding: 0; } }
+</style>
+</head>
+<body>
+<div class="toolbar">
+    <div class="controls">
+        <label for="picker">主题预览</label>
+        <select id="picker">
+$for(theme)$
+            <option value="$theme$">$theme$</option>
+$endfor$
+        </select>
+    </div>
+</div>
+<main>
+<article id="write">
+$body$
+</article>
+</main>
+<script>
+    const picker = document.querySelector('#picker');
+    const sheet = document.querySelector('#theme');
+    for (const option of picker.options) {
+        option.textContent = option.value.replaceAll('-', ' ').replace(/\b\w/g, c => c.toUpperCase());
+    }
+    picker.value = 'stay-with-me-light';
+    picker.addEventListener('change', () => {
+        sheet.href = '../../css/' + picker.value + '.css';
+    });
+
+    const toc = document.createElement('nav');
+    toc.className = 'md-toc';
+    toc.setAttribute('aria-label', '文章目录');
+    for (const heading of document.querySelectorAll('#write h2')) {
+        const link = document.createElement('a');
+        link.href = '#' + heading.id;
+        link.textContent = heading.textContent;
+        toc.append(link);
+    }
+    document.querySelector('#write h1').after(toc);
+    document.querySelectorAll('pre').forEach(block => block.classList.add('md-fences'));
+</script>
+</body>
+</html>

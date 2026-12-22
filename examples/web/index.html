@@ -1,65 +1,191 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>StayWithMe</title>
-    <link rel="stylesheet" href="../../css/stay-with-me/palettes/dark/colors.css">
-    <style>
-        body {
-            margin: 0;
-            padding: 3rem 1rem;
-            color: var(--swm-color-foreground);
-            background: var(--swm-color-canvas);
-            font: 1rem/1.7 system-ui, sans-serif;
-        }
-
-        main {
-            max-width: 48rem;
-            margin: auto;
-        }
-
-        h1 {
-            padding: 0.5rem 1rem;
-            color: var(--swm-color-heading-text);
-            background: var(--swm-color-heading-1);
-            border-radius: 0.4rem;
-        }
-
-        section {
-            padding: 1.5rem;
-            background: var(--swm-color-surface);
-            border: 1px solid var(--swm-color-border);
-            border-radius: 0.5rem;
-        }
-
-        a {
-            color: var(--swm-color-foreground);
-            text-decoration-color: var(--swm-color-primary);
-            text-decoration-thickness: 2px;
-        }
-
-        code {
-            padding: 0.1rem 0.3rem;
-            color: var(--swm-color-code-text);
-            background: var(--swm-color-code-background);
-            border-radius: 0.2rem;
-        }
-
-        small {
-            color: var(--swm-color-muted);
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StayWithMe · 主题预览</title>
+<link id="theme" rel="stylesheet" href="../../css/stay-with-me-light.css">
+<style>
+    body { margin: 0; background-color: var(--swm-color-surface, #e7e9ec); }
+    .toolbar {
+        position: sticky; top: 0; z-index: 1;
+        background: var(--bg-color, var(--swm-color-surface));
+        color: var(--text-color);
+        border-bottom: 1px solid var(--swm-color-border, #ddd);
+        font: 15px system-ui, sans-serif;
+    }
+    .controls {
+        display: flex; align-items: center; justify-content: space-between;
+        max-width: 48rem; margin: auto; padding: 12px 4vw; gap: 8px;
+    }
+    select {
+        font: inherit; color: inherit; background: inherit;
+        border: 1px solid var(--swm-color-border, #aaa);
+        border-radius: 6px; padding: 7px 12px; max-width: 65vw;
+    }
+    option { background: var(--bg-color, var(--swm-color-surface)); }
+    main { max-width: 48rem; margin: auto; padding: 0 4vw; }
+    main #write { margin-block: 2rem 4rem; overflow-wrap: anywhere; }
+    pre { overflow: auto; }
+    pre code { color: inherit; background: transparent; padding: 0; margin: 0; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .4em; }
+    h2 { scroll-margin-top: 5rem; }
+    .md-toc { display: flex; flex-wrap: wrap; gap: .5em 1em; }
+    @media print { .toolbar { display: none; } main { padding: 0; } }
+</style>
 </head>
 <body>
-    <main>
-        <h1>StayWithMe</h1>
-        <section>
-            <h2>单份配色可用于不同 adaptar</h2>
-            <p>在网页中引用设计变量，再为项目自己的组件编写样式。</p>
-            <p><a href="../../readme.md">使用说明</a> · <code>--swm-color-primary</code></p>
-            <small>typora 样式见仓库示例</small>
-        </section>
-    </main>
+<div class="toolbar">
+    <div class="controls">
+        <label for="picker">主题预览</label>
+        <select id="picker">
+            <option value="firefly-dark">firefly-dark</option>
+            <option value="firefly-paper">firefly-paper</option>
+            <option value="firefly-white">firefly-white</option>
+            <option value="stay-with-me-dark">stay-with-me-dark</option>
+            <option value="stay-with-me-light">stay-with-me-light</option>
+            <option value="stay-with-me-print">stay-with-me-print</option>
+        </select>
+    </div>
+</div>
+<main>
+<article id="write">
+<h1 id="staywithme-雨夜观测手记">StayWithMe · 雨夜观测手记</h1>
+<h2 id="夜间记录">夜间记录</h2>
+<h3 id="五月十六日-小雨">五月十六日 · 小雨</h3>
+<h4 id="东侧阳台">东侧阳台</h4>
+<h5 id="录音机-a-stereo">录音机 A · Stereo</h5>
+<h6 id="第-03-段-221408">第 03 段 · 22:14:08</h6>
+<p>雨声从屋檐移到窗台，低处传来一阵自行车铃。录音机的屏幕亮了几秒，显示剩余时间还有 02:17:35。等远处的车开过桥，才听清落在铁栏杆上的水滴，一轻一重，间隔大约半秒。</p>
+<p>The quick brown fox jumps over the lazy dog. 0123456789<br />
+相似字符对照　Il1| O0o　→　<code>Il1| O0o {} [] () != =&gt; ~/雨夜/03.wav</code></p>
+<p><strong>铁栏杆</strong>、<em>远处的车铃</em>、<strong><em>突然响起的雷声</em></strong>、<u>近处的水滴</u>、<del>风噪</del>、<mark>保留这一段</mark>、<mark>HTML 高亮</mark>。</p>
+<p><a href="#采样表">跳到采样表</a> · <a href="https://typora.io/">Typora</a> · <a href="https://typora.io/" class="uri">https://typora.io/</a> · 转义字符 *星号* 和 # 井号</p>
+<hr />
+<h2 id="现场清单">现场清单</h2>
+<ul>
+<li>雨声
+<ul>
+<li>窗台上的散点</li>
+<li>屋檐下连续的水流
+<ul>
+<li><strong>左声道</strong> 靠近排水管</li>
+<li><strong>右声道</strong> 朝向街道</li>
+</ul></li>
+</ul></li>
+<li>环境声与行内代码 <code>ambient.wav</code> 混排，继续写一段足够长的说明，缩窄窗口后观察列表换行时的缩进、标记和下划线。</li>
+</ul>
+<ol type="1">
+<li>架好录音机。</li>
+<li>调整增益。
+<ol type="1">
+<li>监听十秒。</li>
+<li>确认峰值低于 <code>-6 dB</code>。</li>
+</ol></li>
+<li>记录开始时间。</li>
+</ol>
+<ul class="task-list">
+<li><label><input type="checkbox" checked="" />备份原始录音</label></li>
+<li><label><input type="checkbox" />剪掉开头的按键声</label></li>
+<li><label><input type="checkbox" />导出试听版</label></li>
+</ul>
+<blockquote>
+<p>雨声最密的时候，反倒听不清单独的一滴水。</p>
+<blockquote>
+<p>复听笔记 · 戴上耳机，留意第 <strong>17 秒</strong>。</p>
+</blockquote>
+<p>结尾留两秒静音。<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+</blockquote>
+<h2 id="采样表">采样表</h2>
+<p>把鼠标依次移到表头和各行，观察背景色、文字和边框。三列分别左对齐、居中和右对齐。</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">声源</th>
+<th style="text-align: center;">复听标记</th>
+<th style="text-align: right;">时长（秒）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">雨声</td>
+<td style="text-align: center;"><strong>保留</strong></td>
+<td style="text-align: right;">125.40</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">车铃</td>
+<td style="text-align: center;"><code>bell</code></td>
+<td style="text-align: right;">3.08</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">风噪</td>
+<td style="text-align: center;"><del>删除</del></td>
+<td style="text-align: right;">12.50</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">水滴</td>
+<td style="text-align: center;"><em>待定</em></td>
+<td style="text-align: right;">0.75</td>
+</tr>
+</tbody>
+</table>
+<h2 id="代码与字体">代码与字体</h2>
+<p>行内路径 <code>~/audio/night 03.wav</code>，带反引号的代码 <code>`sample`</code>。</p>
+<pre class="python"><code>from pathlib import Path
+
+# 按文件名排序，保留中文路径
+def recordings(folder: Path) -&gt; list[str]:
+    return [p.name for p in sorted(folder.glob(&quot;*.wav&quot;)) if p.stat().st_size &gt; 0]
+
+print(recordings(Path(&quot;雨声&quot;)))</code></pre>
+<pre class="css"><code>#write a:hover {
+    color: var(--swm-color-primary);
+    text-decoration: underline;
+}</code></pre>
+<pre class="text"><code>00:00  ├── 雨声     ████████░░
+00:17  └── 车铃     ██░░░░░░░░
+       0O 1lI  {} []  &lt;&gt;  -&gt;  !=  ==  &amp;&amp;  ||    </code></pre>
+<h2 id="typora-扩展">Typora 扩展</h2>
+<p>部分语法需要在偏好设置中启用。试读 H<sub>2</sub>O、x<sup>2</sup>、:umbrella: 和行内公式 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mn>1</mn><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">f=1/T</annotation></semantics></math>。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">m</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>=</mo><msqrt><mrow><mfrac><mn>1</mn><mi>N</mi></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></munderover><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup></mrow></msqrt></mrow><annotation encoding="application/x-tex">
+x_{\mathrm{rms}}=\sqrt{\frac{1}{N}\sum_{i=1}^{N}x_i^2}
+</annotation></semantics></math></p>
+<pre class="mermaid"><code>graph LR
+    A[录音] --&gt; B{有杂音吗}
+    B --&gt;|是| C[剪辑]
+    B --&gt;|否| D[归档]
+    C --&gt; D</code></pre>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr />
+<ol>
+<li id="fn1"><p>保留尾部环境声，便于和下一段自然衔接。<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+</article>
+</main>
+<script>
+    const picker = document.querySelector('#picker');
+    const sheet = document.querySelector('#theme');
+    for (const option of picker.options) {
+        option.textContent = option.value.replaceAll('-', ' ').replace(/\b\w/g, c => c.toUpperCase());
+    }
+    picker.value = 'stay-with-me-light';
+    picker.addEventListener('change', () => {
+        sheet.href = '../../css/' + picker.value + '.css';
+    });
+
+    const toc = document.createElement('nav');
+    toc.className = 'md-toc';
+    toc.setAttribute('aria-label', '文章目录');
+    for (const heading of document.querySelectorAll('#write h2')) {
+        const link = document.createElement('a');
+        link.href = '#' + heading.id;
+        link.textContent = heading.textContent;
+        toc.append(link);
+    }
+    document.querySelector('#write h1').after(toc);
+    document.querySelectorAll('pre').forEach(block => block.classList.add('md-fences'));
+</script>
 </body>
 </html>
