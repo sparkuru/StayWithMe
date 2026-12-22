@@ -4,3 +4,61 @@
 @import "stay-with-me/adapters/typora/shared/editor.css";
 @import "stay-with-me/adapters/typora/variants/modern/fonts.css";
 @import "stay-with-me/adapters/typora/variants/modern/editor.css";
+
+:root {
+    color-scheme: dark;
+    --bg-color: var(--scope-text-color);
+    --side-bar-bg-color: var(--scope-sidebar-color);
+    --control-text-color: var(--swm-color-muted);
+    --control-text-hover-color: var(--text-color);
+    --item-hover-bg-color: var(--swm-palette-surface-4);
+    --item-hover-text-color: var(--text-color);
+    --active-file-bg-color: var(--swm-palette-heading-6);
+    --active-file-text-color: var(--header-text-color);
+    --active-file-border-color: var(--primary-color);
+    --setting-menu-bg-color: var(--scope-sidebar-color);
+    --setting-menu-item-hover-bg-color: var(--item-hover-bg-color);
+    --setting-menu-item-active-bg-color: var(--active-file-bg-color);
+    --scrollbar-bg-color: #595568;
+    --img-shadow-color: #0005;
+    --table-border-color: var(--swm-color-border);
+    --strong-text-color: var(--header-text-color);
+    --strong-bg-color: transparent;
+    --italic-bg-color: transparent;
+    --deleteline-bg-color: transparent;
+    --deleteline-text-color: var(--swm-color-muted);
+    --mark-text-color: var(--header-text-color);
+    --select-text-font-color: #fff;
+    --search-hit-bg-color: #70502b;
+    --search-select-bg-color: #f2ca83;
+}
+
+#write ::selection {
+    background-color: var(--select-text-bg-color);
+    color: var(--select-text-font-color);
+}
+
+#write .md-search-hit {
+    background-color: var(--search-hit-bg-color);
+    color: #fff1cf;
+}
+
+#write .md-search-hit.md-search-select {
+    background-color: var(--search-select-bg-color);
+    color: #271e14;
+}
+
+#write th { background-color: var(--swm-palette-surface-4); }
+#write th:hover { background-color: var(--table-hover-bg-color); }
+#write hr { background-color: var(--swm-color-border); border-color: var(--swm-color-border); }
+
+#write .md-fences code {
+    background-color: transparent;
+    color: inherit;
+}
+
+#write .md-fences .cm-comment { color: var(--swm-color-muted); }
+#write .md-fences :is(.cm-keyword, .cm-tag, .cm-operator) { color: var(--primary-color); }
+#write .md-fences :is(.cm-string, .cm-string-2) { color: #a7d7c4; }
+#write .md-fences :is(.cm-number, .cm-atom) { color: #efc594; }
+#write .md-fences :is(.cm-def, .cm-property, .cm-builtin) { color: #abc9ef; }

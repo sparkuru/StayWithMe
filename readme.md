@@ -1,6 +1,6 @@
 # StayWithMe
 
-仓库提供深色和浅色两套配色, 以及对应的 Typora 主题
+仓库提供 Dark、Light 两套配色和独立的 Typora Print 打印主题。
 
 其他项目可以只使用设计变量, 不引入 Typora 的选择器、字体或排版样式
 
@@ -10,6 +10,7 @@
 css/
 ├── stay-with-me-dark.css        # Typora 深色主题入口
 ├── stay-with-me-light.css       # Typora 浅色主题入口（暖象牙白与暮色鸢尾）
+├── stay-with-me-print.css       # Typora 打印主题入口
 └── stay-with-me/
     ├── core/                    # 跨项目共用的语义变量
     ├── palettes/                # 各配色方案, 每套各自成目录
@@ -51,12 +52,18 @@ examples/web/                    # 不依赖 Typora 的网页示例
 ## Typora
 
 1. 在 Typora 中打开「主题 → 打开主题文件夹」. 
-2. 将 `css/` 下两个 `stay-with-me-*.css` 文件和整个 `stay-with-me/` 文件夹复制到该主题文件夹, 保持相对路径不变. 也可以只复制需要的主题入口, 但仍需保留 `stay-with-me/` 文件夹.
+2. 将 `css/` 下三个 `stay-with-me-*.css` 文件和整个 `stay-with-me/` 文件夹复制到该主题文件夹, 保持相对路径不变. 也可以只复制需要的主题入口, 但仍需保留 `stay-with-me/` 文件夹.
 3. 重启 Typora, 在主题菜单中选择对应的 StayWithMe 主题. 
 
-Linux 常见的主题目录为 `~/.config/Typora/themes/`. 可用 [`docs/typora/demo.md`](docs/typora/demo.md) 查看标题、表格、代码等元素的效果; [`docs/typora/conf.user.json`](docs/typora/conf.user.json) 是可选的快捷键配置样例. 
+Linux 常见的主题目录为 `~/.config/Typora/themes/`。可用 [预览文档](examples/staywithme-preview.md) 查看效果。
 
 开启 Light 或 Dark 后，正文、目录和侧栏使用系统界面字体，标题优先使用系统衬线字体，代码使用系统等宽字体。主题不包含字体文件，也不加载网络字体。
+
+## Stay With Me Print
+
+打开 [打印样例](examples/staywithme-print.md)，选择「主题 → Stay With Me Print」，再用「文件 → 导出 → PDF」。若导出设置可选主题，请选当前主题。纸张用 A4，缩放 100%，四边页距各 12.7 mm。若导出器覆盖 CSS 页距，请在导出设置中填写相同数值。
+
+编辑时显示连续白纸，实际分页以 PDF 为准。正文小四、1.5 倍行距、首行缩进两字。英文优先使用 Times New Roman，中文优先使用宋体或系统衬线字体。标题沿用原文编号。导出可编辑的 DOCX 时，排版由 Word 参考模板控制。
 
 ## 扩展
 
