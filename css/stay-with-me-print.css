@@ -30,7 +30,7 @@
 
 #write {
     color: var(--text-color);
-    font: 12pt/1.5 var(--print-font);
+    font: 12pt/1.35 var(--print-font);
     overflow-wrap: anywhere;
     orphans: 2;
     widows: 2;
@@ -38,7 +38,7 @@
 
 #write p { margin: 0; }
 #write > p {
-    margin-top: 0.75em;
+    margin-top: 1.35em;
     text-align: justify;
     text-indent: 2em;
 }
@@ -58,15 +58,61 @@
 
 #write h1, #write h2 { font-size: 14pt; }
 #write h1 { text-align: center; }
+
+#write :is(h3, h4, h5, h6) {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    padding-left: 0.61em;
+    background: linear-gradient(var(--primary-color), var(--primary-color))
+        left 0.25em / 0.16em 1em no-repeat;
+}
+
 #write > :first-child { margin-top: 0; }
 
 #write a { color: var(--primary-color); text-decoration: underline; }
 #write .md-toc { margin: 12pt 0; font-size: 11pt; }
 #write .md-toc a { color: inherit; text-decoration: none; }
 
-#write :is(ul, ol) { margin: 6pt 0; padding-left: 3em; }
-#write li :is(ul, ol) { padding-left: 2em; margin: 4pt 0 0; }
-#write li { line-height: 1.25; margin-bottom: 4pt; }
+#write > :is(ul, ol) {
+    margin-block: 1.35em;
+}
+
+#write :is(ul, ol) {
+    line-height: 1.3;
+}
+
+#write ul {
+    padding-inline-start: 2.4ch;
+}
+
+#write ol {
+    padding-inline-start: 3.5ch;
+}
+
+#write li,
+#write li > :is(ul, ol),
+#write li > p:first-child {
+    margin-block: 0;
+}
+
+#write li > p:last-child {
+    margin-bottom: 0;
+}
+
+#write ul.task-list > li,
+#write li.task-list-item {
+    list-style: none;
+}
+
+#write ul:not(.task-list) > li:not(.task-list-item)::marker {
+    content: "•\00a0";
+    color: var(--primary-color);
+}
+
+#write ol > li::marker {
+    color: var(--text-color);
+    font-variant-numeric: tabular-nums;
+}
 
 #write blockquote {
     margin: 8pt 2em;
@@ -102,6 +148,7 @@
 #write pre:not(.md-fences-advanced) {
     margin: 8pt 0;
     padding: 6pt 1em;
+    padding-inline-start: 4ch;
     border: 0.5pt solid #bbb;
     white-space: pre-wrap;
 }
