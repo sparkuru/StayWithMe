@@ -1,0 +1,413 @@
+/* Semantic colors are shared by every platform adapter. */
+[data-article-content][data-content-theme='stay-with-me'] {
+    --swm-color-primary: var(--swm-palette-heading-1);
+    --swm-color-canvas: var(--swm-palette-surface-3);
+    --swm-color-surface: var(--swm-palette-surface-5);
+    --swm-color-sidebar: var(--swm-palette-surface-1);
+    --swm-color-header-surface: var(--swm-palette-surface-2);
+    --swm-color-foreground: var(--swm-palette-text-0);
+    --swm-color-background: var(--swm-palette-text-1);
+    --swm-color-border: var(--swm-palette-text-2);
+    --swm-color-muted: var(--swm-palette-text-3);
+    --swm-color-emphasis: var(--swm-palette-text-6);
+    --swm-color-underline: var(--swm-palette-text-7);
+    --swm-color-selection: var(--swm-palette-text-8);
+    --swm-color-highlight: var(--swm-palette-text-9);
+    --swm-color-heading-text: var(--swm-palette-heading-0);
+    --swm-color-heading-1: var(--swm-palette-heading-1);
+    --swm-color-heading-2: var(--swm-palette-heading-2);
+    --swm-color-heading-3: var(--swm-palette-heading-3);
+    --swm-color-heading-4: var(--swm-palette-heading-4);
+    --swm-color-heading-5: var(--swm-palette-heading-5);
+    --swm-color-heading-6: var(--swm-palette-heading-6);
+    --swm-color-code-text: var(--swm-color-foreground);
+    --swm-color-code-background: var(--swm-color-border);
+    --swm-color-code-block-background: var(--swm-color-code-background);
+    --swm-color-table-hover: var(--swm-color-heading-2);
+}
+
+
+/* HYW signature palette v01 */
+[data-article-content][data-content-theme='stay-with-me'] {
+    --swm-iris: #51446F;
+    --swm-ink: #29243D;
+    --swm-wisteria: #AC98C8;
+    --swm-garnet: #782D46;
+    --swm-ivory: #F4F0EA;
+    --swm-smoke: #75628F;
+    --swm-silver: #B9B9C2;
+
+    --swm-palette-heading-0: var(--swm-ivory);
+    --swm-palette-heading-1: var(--swm-iris);
+    --swm-palette-heading-2: var(--swm-smoke);
+    --swm-palette-heading-3: var(--swm-wisteria);
+    --swm-palette-heading-4: #CEC1D8;
+    --swm-palette-heading-5: #DFD6E0;
+    --swm-palette-heading-6: #EAE5E7;
+
+    --swm-palette-text-0: var(--swm-ink);
+    --swm-palette-text-1: var(--swm-ivory);
+    --swm-palette-text-2: var(--swm-silver);
+    --swm-palette-text-3: var(--swm-smoke);
+    --swm-palette-text-4: var(--swm-garnet);
+    --swm-palette-text-5: var(--swm-garnet);
+    --swm-palette-text-6: var(--swm-garnet);
+    --swm-palette-text-7: #E4DAE7;
+    --swm-palette-text-8: var(--swm-wisteria);
+    --swm-palette-text-9: #EAD0D6;
+
+    --swm-palette-surface-1: #EAE5E7;
+    --swm-palette-surface-2: #DFD6E0;
+    --swm-palette-surface-3: var(--swm-ivory);
+    --swm-palette-surface-4: #EEE9E8;
+    --swm-palette-surface-5: var(--swm-ivory);
+
+    --swm-color-code-background: #E4DAE7;
+    --swm-color-code-block-background: #EAE5E7;
+    --swm-color-table-hover: var(--swm-iris);
+}
+
+[data-article-content][data-content-theme='stay-with-me'] { color-scheme: light; }
+/* Semantic colors are shared by every platform adapter. */
+[data-article-content][data-content-theme='stay-with-me'][data-swm-scheme='dark'],
+[data-terminal-palette$='-dark'] [data-article-content][data-content-theme='stay-with-me']:not([data-swm-scheme='light']) {
+    --swm-color-primary: var(--swm-palette-heading-1);
+    --swm-color-canvas: var(--swm-palette-surface-3);
+    --swm-color-surface: var(--swm-palette-surface-5);
+    --swm-color-sidebar: var(--swm-palette-surface-1);
+    --swm-color-header-surface: var(--swm-palette-surface-2);
+    --swm-color-foreground: var(--swm-palette-text-0);
+    --swm-color-background: var(--swm-palette-text-1);
+    --swm-color-border: var(--swm-palette-text-2);
+    --swm-color-muted: var(--swm-palette-text-3);
+    --swm-color-emphasis: var(--swm-palette-text-6);
+    --swm-color-underline: var(--swm-palette-text-7);
+    --swm-color-selection: var(--swm-palette-text-8);
+    --swm-color-highlight: var(--swm-palette-text-9);
+    --swm-color-heading-text: var(--swm-palette-heading-0);
+    --swm-color-heading-1: var(--swm-palette-heading-1);
+    --swm-color-heading-2: var(--swm-palette-heading-2);
+    --swm-color-heading-3: var(--swm-palette-heading-3);
+    --swm-color-heading-4: var(--swm-palette-heading-4);
+    --swm-color-heading-5: var(--swm-palette-heading-5);
+    --swm-color-heading-6: var(--swm-palette-heading-6);
+    --swm-color-code-text: var(--swm-color-foreground);
+    --swm-color-code-background: var(--swm-color-border);
+    --swm-color-code-block-background: var(--swm-color-code-background);
+    --swm-color-table-hover: var(--swm-color-heading-2);
+}
+
+
+[data-article-content][data-content-theme='stay-with-me'][data-swm-scheme='dark'],
+[data-terminal-palette$='-dark'] [data-article-content][data-content-theme='stay-with-me']:not([data-swm-scheme='light']) {
+    --swm-palette-heading-0: #f4effb;
+    --swm-palette-heading-1: #c4afe5;
+    --swm-palette-heading-2: #ac98c8;
+    --swm-palette-heading-3: #75628f;
+    --swm-palette-heading-4: #51446f;
+    --swm-palette-heading-5: #403653;
+    --swm-palette-heading-6: #322c43;
+
+    --swm-palette-text-0: #dedce5;
+    --swm-palette-text-1: #1e1d26;
+    --swm-palette-text-2: #454251;
+    --swm-palette-text-3: #ada9ba;
+    --swm-palette-text-4: #f4c3ce;
+    --swm-palette-text-5: #eda8bb;
+    --swm-palette-text-6: #e7a6b8;
+    --swm-palette-text-7: #343040;
+    --swm-palette-text-8: #385476;
+    --swm-palette-text-9: #56416c;
+
+    --swm-palette-surface-1: #18171f;
+    --swm-palette-surface-2: #25232e;
+    --swm-palette-surface-3: #1e1d26;
+    --swm-palette-surface-4: #292733;
+    --swm-palette-surface-5: #1e1d26;
+
+    --swm-color-heading-1: var(--swm-palette-heading-4);
+    --swm-color-heading-2: var(--swm-palette-heading-2);
+    --swm-color-code-text: #d2c6e9;
+    --swm-color-code-background: #343040;
+    --swm-color-code-block-background: var(--swm-palette-surface-1);
+    --swm-color-table-hover: #353044;
+}
+
+[data-article-content][data-content-theme='stay-with-me'][data-swm-scheme='dark'],
+[data-terminal-palette$='-dark'] [data-article-content][data-content-theme='stay-with-me']:not([data-swm-scheme='light']) { color-scheme: dark; }
+/* Semantic colors are shared by every platform adapter. */
+[data-article-content][data-content-theme='firefly'] {
+    --swm-color-primary: var(--swm-palette-heading-1);
+    --swm-color-canvas: var(--swm-palette-surface-3);
+    --swm-color-surface: var(--swm-palette-surface-5);
+    --swm-color-sidebar: var(--swm-palette-surface-1);
+    --swm-color-header-surface: var(--swm-palette-surface-2);
+    --swm-color-foreground: var(--swm-palette-text-0);
+    --swm-color-background: var(--swm-palette-text-1);
+    --swm-color-border: var(--swm-palette-text-2);
+    --swm-color-muted: var(--swm-palette-text-3);
+    --swm-color-emphasis: var(--swm-palette-text-6);
+    --swm-color-underline: var(--swm-palette-text-7);
+    --swm-color-selection: var(--swm-palette-text-8);
+    --swm-color-highlight: var(--swm-palette-text-9);
+    --swm-color-heading-text: var(--swm-palette-heading-0);
+    --swm-color-heading-1: var(--swm-palette-heading-1);
+    --swm-color-heading-2: var(--swm-palette-heading-2);
+    --swm-color-heading-3: var(--swm-palette-heading-3);
+    --swm-color-heading-4: var(--swm-palette-heading-4);
+    --swm-color-heading-5: var(--swm-palette-heading-5);
+    --swm-color-heading-6: var(--swm-palette-heading-6);
+    --swm-color-code-text: var(--swm-color-foreground);
+    --swm-color-code-background: var(--swm-color-border);
+    --swm-color-code-block-background: var(--swm-color-code-background);
+    --swm-color-table-hover: var(--swm-color-heading-2);
+}
+
+
+[data-article-content][data-content-theme='firefly'] {
+    --swm-palette-heading-0: var(--swm-firefly-ink);
+    --swm-palette-heading-1: var(--swm-firefly-command);
+    --swm-palette-heading-2: var(--swm-color-link);
+    --swm-palette-heading-3: var(--swm-firefly-muted);
+    --swm-palette-heading-4: var(--swm-firefly-border);
+    --swm-palette-heading-5: var(--swm-firefly-code);
+    --swm-palette-heading-6: var(--swm-firefly-subtle);
+
+    --swm-palette-text-0: var(--swm-firefly-ink);
+    --swm-palette-text-1: var(--swm-firefly-surface);
+    --swm-palette-text-2: var(--swm-firefly-border);
+    --swm-palette-text-3: var(--swm-firefly-muted);
+    --swm-palette-text-4: var(--swm-firefly-warning);
+    --swm-palette-text-5: var(--swm-firefly-warning);
+    --swm-palette-text-6: var(--swm-firefly-warning);
+    --swm-palette-text-7: var(--swm-firefly-subtle);
+    --swm-palette-text-8: var(--swm-firefly-selection);
+    --swm-palette-text-9: var(--swm-firefly-highlight);
+
+    --swm-palette-surface-1: var(--swm-firefly-canvas);
+    --swm-palette-surface-2: var(--swm-firefly-subtle);
+    --swm-palette-surface-3: var(--swm-firefly-canvas);
+    --swm-palette-surface-4: var(--swm-firefly-subtle);
+    --swm-palette-surface-5: var(--swm-firefly-surface);
+
+    --swm-color-heading-1: var(--swm-firefly-subtle);
+    --swm-color-code-text: var(--swm-color-primary);
+    --swm-color-code-background: var(--swm-firefly-code);
+    --swm-color-table-hover: var(--swm-firefly-subtle);
+}
+
+
+[data-article-content][data-content-theme='firefly'] {
+    --swm-firefly-scheme: light;
+    --swm-firefly-canvas: #f7f9f6;
+    --swm-firefly-surface: #fff;
+    --swm-firefly-subtle: #edf2ef;
+    --swm-firefly-code: #e8eeec;
+    --swm-firefly-ink: #24313c;
+    --swm-firefly-muted: #52606b;
+    --swm-firefly-command: #315f42;
+    --swm-color-link: #286d68;
+    --swm-firefly-warning: #785d00;
+    --swm-firefly-border: #616c8c;
+    --swm-firefly-highlight: #f2de7973;
+    --swm-firefly-selection: var(--swm-firefly-highlight);
+    --swm-firefly-selected-text: var(--swm-firefly-ink);
+}
+
+[data-article-content][data-content-theme='firefly'] { color-scheme: light; }
+/* Semantic colors are shared by every platform adapter. */
+[data-article-content][data-content-theme='firefly'][data-swm-scheme='dark'],
+[data-terminal-palette$='-dark'] [data-article-content][data-content-theme='firefly']:not([data-swm-scheme='light']) {
+    --swm-color-primary: var(--swm-palette-heading-1);
+    --swm-color-canvas: var(--swm-palette-surface-3);
+    --swm-color-surface: var(--swm-palette-surface-5);
+    --swm-color-sidebar: var(--swm-palette-surface-1);
+    --swm-color-header-surface: var(--swm-palette-surface-2);
+    --swm-color-foreground: var(--swm-palette-text-0);
+    --swm-color-background: var(--swm-palette-text-1);
+    --swm-color-border: var(--swm-palette-text-2);
+    --swm-color-muted: var(--swm-palette-text-3);
+    --swm-color-emphasis: var(--swm-palette-text-6);
+    --swm-color-underline: var(--swm-palette-text-7);
+    --swm-color-selection: var(--swm-palette-text-8);
+    --swm-color-highlight: var(--swm-palette-text-9);
+    --swm-color-heading-text: var(--swm-palette-heading-0);
+    --swm-color-heading-1: var(--swm-palette-heading-1);
+    --swm-color-heading-2: var(--swm-palette-heading-2);
+    --swm-color-heading-3: var(--swm-palette-heading-3);
+    --swm-color-heading-4: var(--swm-palette-heading-4);
+    --swm-color-heading-5: var(--swm-palette-heading-5);
+    --swm-color-heading-6: var(--swm-palette-heading-6);
+    --swm-color-code-text: var(--swm-color-foreground);
+    --swm-color-code-background: var(--swm-color-border);
+    --swm-color-code-block-background: var(--swm-color-code-background);
+    --swm-color-table-hover: var(--swm-color-heading-2);
+}
+
+
+[data-article-content][data-content-theme='firefly'][data-swm-scheme='dark'],
+[data-terminal-palette$='-dark'] [data-article-content][data-content-theme='firefly']:not([data-swm-scheme='light']) {
+    --swm-palette-heading-0: var(--swm-firefly-ink);
+    --swm-palette-heading-1: var(--swm-firefly-command);
+    --swm-palette-heading-2: var(--swm-color-link);
+    --swm-palette-heading-3: var(--swm-firefly-muted);
+    --swm-palette-heading-4: var(--swm-firefly-border);
+    --swm-palette-heading-5: var(--swm-firefly-code);
+    --swm-palette-heading-6: var(--swm-firefly-subtle);
+
+    --swm-palette-text-0: var(--swm-firefly-ink);
+    --swm-palette-text-1: var(--swm-firefly-surface);
+    --swm-palette-text-2: var(--swm-firefly-border);
+    --swm-palette-text-3: var(--swm-firefly-muted);
+    --swm-palette-text-4: var(--swm-firefly-warning);
+    --swm-palette-text-5: var(--swm-firefly-warning);
+    --swm-palette-text-6: var(--swm-firefly-warning);
+    --swm-palette-text-7: var(--swm-firefly-subtle);
+    --swm-palette-text-8: var(--swm-firefly-selection);
+    --swm-palette-text-9: var(--swm-firefly-highlight);
+
+    --swm-palette-surface-1: var(--swm-firefly-canvas);
+    --swm-palette-surface-2: var(--swm-firefly-subtle);
+    --swm-palette-surface-3: var(--swm-firefly-canvas);
+    --swm-palette-surface-4: var(--swm-firefly-subtle);
+    --swm-palette-surface-5: var(--swm-firefly-surface);
+
+    --swm-color-heading-1: var(--swm-firefly-subtle);
+    --swm-color-code-text: var(--swm-color-primary);
+    --swm-color-code-background: var(--swm-firefly-code);
+    --swm-color-table-hover: var(--swm-firefly-subtle);
+}
+
+
+[data-article-content][data-content-theme='firefly'][data-swm-scheme='dark'],
+[data-terminal-palette$='-dark'] [data-article-content][data-content-theme='firefly']:not([data-swm-scheme='light']) {
+    --swm-firefly-scheme: dark;
+    --swm-firefly-canvas: #111923;
+    --swm-firefly-surface: #18232e;
+    --swm-firefly-subtle: #22313d;
+    --swm-firefly-code: #192531;
+    --swm-firefly-ink: #e1e8df;
+    --swm-firefly-muted: #a5b5b3;
+    --swm-firefly-command: #b2d59b;
+    --swm-color-link: #86aaa5;
+    --swm-firefly-warning: #f2de79;
+    --swm-firefly-border: #7886a2;
+    --swm-firefly-highlight: #f2de7947;
+    --swm-firefly-selection: var(--swm-firefly-border);
+    --swm-firefly-selected-text: var(--swm-firefly-canvas);
+}
+
+[data-article-content][data-content-theme='firefly'][data-swm-scheme='dark'],
+[data-terminal-palette$='-dark'] [data-article-content][data-content-theme='firefly']:not([data-swm-scheme='light']) { color-scheme: dark; }
+/* The build prepends the four article-scoped palettes. */
+[data-article-content]:is([data-content-theme="stay-with-me"], [data-content-theme="firefly"]) {
+    --article-content-accent: var(--swm-color-heading-2);
+    --article-content-text: var(--swm-color-foreground);
+    --article-content-muted: var(--swm-color-muted);
+    --article-content-surface: var(--swm-color-canvas);
+    --article-content-surface-raised: var(--swm-color-surface);
+    --article-content-border: var(--swm-color-border);
+    --article-content-link: var(--swm-color-primary);
+    --article-content-focus: var(--swm-color-primary);
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 1em 2ch;
+    background-color: var(--swm-color-surface);
+    color: var(--swm-color-foreground);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+
+    &[data-content-theme="firefly"] { --article-content-link: var(--swm-color-link); }
+
+    & :is(h1, h2, h3, h4, h5, h6) {
+        margin: 1.2em 0 0.45em;
+        font-family: ui-serif, "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+        font-weight: 600;
+        line-height: 1.4;
+        color: var(--swm-color-foreground);
+    }
+    & h1 {
+        margin-top: 0;
+        padding: 0.3em 0.5em;
+        border-radius: 6px;
+        text-align: center;
+        font-size: 2em;
+        background: var(--swm-color-heading-1);
+        color: var(--swm-color-heading-text);
+    }
+    & h2 {
+        font-size: 1.55em;
+    }
+    & h3 { font-size: 1.3em; color: var(--swm-color-primary); }
+    & h4 { font-size: 1.15em; }
+    & h5 { font-size: 1.05em; }
+    & h6 { font-size: 1em; font-weight: 500; }
+    & :is(h1, h2, h3, h4, h5) + :is(h2, h3, h4, h5, h6) { margin-top: 0.55em; }
+
+    & > :is(p, ul, ol) { margin-block: 1.35em; }
+    & > :first-child { margin-top: 0; }
+    & > :last-child { margin-bottom: 0; }
+    & :is(ul, ol) { line-height: 1.3; }
+    & ul { padding-inline-start: 2.4ch; }
+    & ol { padding-inline-start: 3.5ch; }
+    & li, & li > :is(ul, ol), & li > p:first-child { margin-block: 0; }
+    & li > p:last-child { margin-bottom: 0; }
+    & ul.task-list > li, & li.task-list-item { list-style: none; }
+    & a { color: var(--article-content-link); text-underline-offset: 0.15em; }
+    & h1 a { color: inherit; }
+    & em { color: var(--swm-color-emphasis); }
+    & mark { background: var(--swm-color-highlight); color: inherit; }
+    & blockquote {
+        margin-inline: 0;
+    }
+    & code:not(pre code) {
+        padding: 0.12em 0.35em;
+        border-radius: 3px;
+        color: var(--swm-color-code-text);
+        background: var(--swm-color-code-background);
+    }
+    /* Terminal owns its scroll containers, syntax highlighting and line numbers. */
+    & pre:not(.terminal-code-body pre, .terminal-wide pre, .wide-content pre, .mermaid) {
+        overflow: auto;
+        padding: 0.9em 1.1em 0.9em 4ch;
+        line-height: 1.3;
+        background-color: var(--swm-color-code-block-background);
+        color: var(--swm-color-code-text);
+        border-radius: 3px;
+    }
+    & table { border-collapse: collapse; }
+    & :is(th, td) { border: 1px solid var(--swm-color-border); padding: 0.35em 0.6em; }
+    & th { background: var(--swm-color-header-surface); }
+    & img { max-width: 100%; height: auto; }
+}
+
+[data-article-content]:is([data-content-theme="stay-with-me"], [data-content-theme="firefly"]) h2 {
+    border-left: 0.16em solid var(--article-content-accent);
+    padding-left: 0.45em;
+}
+[data-article-content]:is([data-content-theme="stay-with-me"], [data-content-theme="firefly"]) h3 {
+    border-left: 0.16em solid var(--article-content-accent);
+    padding-left: 0.45em;
+}
+[data-article-content]:is([data-content-theme="stay-with-me"], [data-content-theme="firefly"]) h4 {
+    border-left: 0.16em solid var(--article-content-accent);
+    padding-left: 0.45em;
+}
+[data-article-content]:is([data-content-theme="stay-with-me"], [data-content-theme="firefly"]) h5 {
+    border-left: 0.16em solid var(--article-content-accent);
+    padding-left: 0.45em;
+}
+[data-article-content]:is([data-content-theme="stay-with-me"], [data-content-theme="firefly"]) h6 {
+    border-left: 0.16em solid var(--article-content-accent);
+    padding-left: 0.45em;
+}
+[data-article-content]:is([data-content-theme="stay-with-me"], [data-content-theme="firefly"]) li { line-height: 1.3; }
+[data-article-content]:is([data-content-theme="stay-with-me"], [data-content-theme="firefly"]) ul:not(.task-list) > li:not(.task-list-item)::marker {
+    content: "• ";
+    color: var(--article-content-link);
+}
+[data-article-content]:is([data-content-theme="stay-with-me"], [data-content-theme="firefly"]) ol > li::marker { color: var(--article-content-accent); }
+[data-article-content]:is([data-content-theme="stay-with-me"], [data-content-theme="firefly"]) blockquote {
+    border-left: 3px solid var(--article-content-link);
+    padding-left: 1em;
+}

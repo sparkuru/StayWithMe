@@ -22,7 +22,13 @@ target/
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
-/dist/
+/dist/*
+!/dist/typora/
+!/dist/firefly/
+!/dist/palettes/
+!/dist/markdown/
+!/dist/web/
+!/dist/terminal/
 /nbdist/
 /.nb-gradle/
 build/
@@ -36,7 +42,7 @@ build/
 *.pyc
 
 ### Local font resources ###
-/css/stay-with-me/fonts/
+/dist/typora/**/fonts/
 *.eot
 *.otc
 *.otf

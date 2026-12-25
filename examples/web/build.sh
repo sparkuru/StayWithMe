@@ -11,7 +11,7 @@ main() {
 		}
 	done
 	cd -- "$(dirname -- "$0")"
-	for file in ../../css/*.css; do
+	for file in ../../dist/typora/*.css; do
 		name=${file##*/}
 		[[ $name =~ ^[a-zA-Z0-9_-]+\.css$ ]] || {
 			printf 'Invalid theme filename: %s\n' "$name" >&2

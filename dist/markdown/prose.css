@@ -1,0 +1,30 @@
+[data-swm-prose] h2 {
+    border-left: 0.16em solid var(--article-content-accent, var(--swm-color-heading-2, currentColor));
+    padding-left: 0.45em;
+}
+[data-swm-prose] h3 {
+    border-left: 0.16em solid var(--article-content-accent, var(--swm-color-heading-2, currentColor));
+    padding-left: 0.45em;
+}
+[data-swm-prose] h4 {
+    border-left: 0.16em solid var(--article-content-accent, var(--swm-color-heading-2, currentColor));
+    padding-left: 0.45em;
+}
+[data-swm-prose] h5 {
+    border-left: 0.16em solid var(--article-content-accent, var(--swm-color-heading-2, currentColor));
+    padding-left: 0.45em;
+}
+[data-swm-prose] h6 {
+    border-left: 0.16em solid var(--article-content-accent, var(--swm-color-heading-2, currentColor));
+    padding-left: 0.45em;
+}
+[data-swm-prose] li { line-height: 1.3; }
+[data-swm-prose] ul:not(.task-list) > li:not(.task-list-item)::marker {
+    content: "• ";
+    color: var(--article-content-link, var(--swm-color-link, var(--swm-color-primary, currentColor)));
+}
+[data-swm-prose] ol > li::marker { color: var(--article-content-accent, var(--swm-color-heading-2, currentColor)); }
+[data-swm-prose] blockquote {
+    border-left: 3px solid var(--article-content-link, var(--swm-color-link, var(--swm-color-primary, currentColor)));
+    padding-left: 1em;
+}

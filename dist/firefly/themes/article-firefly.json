@@ -1,0 +1,35 @@
+{
+  "light": {
+    "text": "#24313c",
+    "muted": "#52606b",
+    "surface": "#f7f9f6",
+    "surface-raised": "#ffffff",
+    "border": "#616c8c",
+    "link": "#286d68",
+    "focus": "#315f42",
+    "heading": "#315f42",
+    "accent": "#286d68",
+    "code-text": "#315f42",
+    "code-background": "#e8eeec"
+  },
+  "dark": {
+    "text": "#e1e8df",
+    "muted": "#a5b5b3",
+    "surface": "#111923",
+    "surface-raised": "#18232e",
+    "border": "#7886a2",
+    "link": "#86aaa5",
+    "focus": "#b2d59b",
+    "heading": "#b2d59b",
+    "accent": "#86aaa5",
+    "code-text": "#b2d59b",
+    "code-background": "#192531"
+  },
+  "typography": {
+    "headingFont": "serif",
+    "lineHeight": 1.35,
+    "paragraphGapEm": 1.35,
+    "preIndentCh": 4
+  },
+  "stylesheet": ":scope h2 {\n    border-left: 0.16em solid var(--article-content-accent);\n    padding-left: 0.45em;\n}\n:scope h3 {\n    border-left: 0.16em solid var(--article-content-accent);\n    padding-left: 0.45em;\n}\n:scope h4 {\n    border-left: 0.16em solid var(--article-content-accent);\n    padding-left: 0.45em;\n}\n:scope h5 {\n    border-left: 0.16em solid var(--article-content-accent);\n    padding-left: 0.45em;\n}\n:scope h6 {\n    border-left: 0.16em solid var(--article-content-accent);\n    padding-left: 0.45em;\n}\n:scope li { line-height: 1.3; }\n:scope ul > li::marker {\n    content: \"• \";\n    color: var(--article-content-link);\n}\n:scope ol > li::marker { color: var(--article-content-accent); }\n:scope blockquote {\n    border-left: 3px solid var(--article-content-link);\n    padding-left: 1em;\n}\n"
+}

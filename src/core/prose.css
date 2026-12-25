@@ -1,0 +1,30 @@
+:scope h2 {
+    border-left: 0.16em solid var(--article-content-accent);
+    padding-left: 0.45em;
+}
+:scope h3 {
+    border-left: 0.16em solid var(--article-content-accent);
+    padding-left: 0.45em;
+}
+:scope h4 {
+    border-left: 0.16em solid var(--article-content-accent);
+    padding-left: 0.45em;
+}
+:scope h5 {
+    border-left: 0.16em solid var(--article-content-accent);
+    padding-left: 0.45em;
+}
+:scope h6 {
+    border-left: 0.16em solid var(--article-content-accent);
+    padding-left: 0.45em;
+}
+:scope li { line-height: 1.3; }
+:scope ul > li::marker {
+    content: "• ";
+    color: var(--article-content-link);
+}
+:scope ol > li::marker { color: var(--article-content-accent); }
+:scope blockquote {
+    border-left: 3px solid var(--article-content-link);
+    padding-left: 1em;
+}

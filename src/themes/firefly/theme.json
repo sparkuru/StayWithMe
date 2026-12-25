@@ -1,0 +1,11 @@
+{
+  "id": "firefly",
+  "label": "SWM Firefly",
+  "order": 2,
+  "profile": "firefly",
+  "variants": {
+    "light": "palettes/firefly-light/colors.css",
+    "dark": "palettes/firefly-dark/colors.css"
+  },
+  "targets": ["typora", "web", "terminal", "firefly"]
+}

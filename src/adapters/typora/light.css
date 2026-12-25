@@ -1,0 +1,6 @@
+
+:root {
+    --select-text-font-color: var(--text-color);
+    --table-border-color: var(--swm-color-border);
+    --setting-menu-item-active-bg-color: var(--swm-ink);
+}

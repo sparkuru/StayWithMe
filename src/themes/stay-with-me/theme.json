@@ -1,0 +1,11 @@
+{
+  "id": "stay-with-me",
+  "label": "StayWithMe",
+  "order": 1,
+  "variants": {
+    "light": "palettes/light/colors.css",
+    "dark": "palettes/dark/colors.css",
+    "print": "print.css"
+  },
+  "targets": ["typora", "web", "terminal", "firefly"]
+}

@@ -1,0 +1,12 @@
+:root {
+    --text-font-family: system-ui, sans-serif;
+    --header-font-family: var(--text-font-family);
+    --code-font-family: ui-monospace, monospace;
+    font-family: var(--text-font-family);
+    --toc-font-family: var(--text-font-family);
+    --sidebar-font-family: var(--text-font-family);
+    --setting-menu-font-family: var(--text-font-family);
+    --setting-content-font-family: var(--text-font-family);
+    --preferences-menu-font-family: var(--text-font-family);
+    --preferences-content-font-family: var(--text-font-family);
+}

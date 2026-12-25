@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "namespace": "swm",
+  "version": "0.2.0",
+  "terminal": [
+    {
+      "id": "stay-with-me-light",
+      "label": "StayWithMe 浅色",
+      "scheme": "light",
+      "file": "themes/stay-with-me-light.json"
+    },
+    {
+      "id": "stay-with-me-dark",
+      "label": "StayWithMe 深色",
+      "scheme": "dark",
+      "file": "themes/stay-with-me-dark.json"
+    },
+    {
+      "id": "firefly-light",
+      "label": "SWM Firefly 浅色",
+      "scheme": "light",
+      "file": "themes/firefly-light.json"
+    },
+    {
+      "id": "firefly-dark",
+      "label": "SWM Firefly 深色",
+      "scheme": "dark",
+      "file": "themes/firefly-dark.json"
+    }
+  ],
+  "content": [
+    {
+      "id": "stay-with-me",
+      "label": "StayWithMe",
+      "file": "themes/article-stay-with-me.json"
+    },
+    {
+      "id": "firefly",
+      "label": "SWM Firefly",
+      "file": "themes/article-firefly.json"
+    }
+  ]
+}

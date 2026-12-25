@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StayWithMe · Web Markdown</title>
+<link rel="stylesheet" href="../../dist/web/markdown.css">
+<style>
+    body { margin: 0 auto; padding: 1rem; max-width: 86rem; font: 16px/1.5 system-ui, sans-serif; background: #e9e9ed; color: #29243d; }
+    header { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; }
+    header a { color: inherit; margin-inline-end: auto; }
+    select { font: inherit; padding: .25em; }
+    main { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: 1rem; }
+</style>
+<header>
+    <a href="index.html">← Typora 主题预览</a>
+    <label>配色
+        <select id="scheme">
+            <option value="light">浅色</option>
+            <option value="dark">深色</option>
+            <option value="both">深浅对照</option>
+        </select>
+    </label>
+</header>
+<main>
+    <article data-article-content data-content-theme="stay-with-me"></article>
+    <article data-article-content data-content-theme="firefly"></article>
+</main>
+<template>
+    <h1></h1>
+    <h2>雨声采集记录</h2>
+    <p>清晨六点，在窗台架好录音机。原始文件保存为 <code>rain.wav</code>。</p>
+    <h3>录音前检查</h3>
+    <ul>
+        <li>戴上耳机，检查底噪。</li>
+        <li>确认两个声道的方向。
+            <ul><li>左侧靠近屋檐，右侧朝向街道。</li></ul>
+        </li>
+        <li>观察峰值，给突然经过的车辆留出余量。</li>
+    </ul>
+    <h4>回放与备份</h4>
+    <ol><li>回放开头与结尾。</li><li>将原始文件复制到备份盘。</li></ol>
+    <pre><code>ffprobe -hide_banner rain.wav
+sha256sum rain.wav &gt; rain.sha256</code></pre>
+    <blockquote>保留末尾的 <em>十秒环境声</em>，方便剪辑。</blockquote>
+    <table>
+        <thead><tr><th>片段</th><th>时长</th><th>备注</th></tr></thead>
+        <tbody><tr><td>屋檐</td><td>02:15</td><td><mark>待剪辑</mark></td></tr></tbody>
+    </table>
+</template>
+<script>
+    const articles = document.querySelectorAll('article');
+    const scheme = document.querySelector('#scheme');
+    for (const article of articles) {
+        article.append(document.querySelector('template').content.cloneNode(true));
+        article.querySelector('h1').textContent = article.dataset.contentTheme === 'firefly' ? 'Firefly' : 'StayWithMe';
+    }
+    function update() {
+        articles.forEach((article, index) => {
+            article.dataset.swmScheme = scheme.value === 'both' ? ['light', 'dark'][index] : scheme.value;
+        });
+    }
+    scheme.addEventListener('change', update);
+    update();
+</script>
+</html>

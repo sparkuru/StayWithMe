@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>StayWithMe · 主题预览</title>
-<link id="theme" rel="stylesheet" href="../../css/stay-with-me-light.css">
+<link id="theme" rel="stylesheet" href="../../dist/typora/stay-with-me-light.css">
 <style>
     body { margin: 0; background-color: var(--swm-color-surface, #e7e9ec); }
     .toolbar {
@@ -59,7 +59,7 @@ $body$
     }
     picker.value = 'stay-with-me-light';
     picker.addEventListener('change', () => {
-        sheet.href = '../../css/' + picker.value + '.css';
+        sheet.href = '../../dist/typora/' + picker.value + '.css';
     });
 
     const toc = document.createElement('nav');

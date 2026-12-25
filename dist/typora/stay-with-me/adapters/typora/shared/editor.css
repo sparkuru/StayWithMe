@@ -1,0 +1,337 @@
+/* 页面 基础配置 */
+:root {
+    /*基础字体大小*/
+    font-size: 18px;
+    /*控制单词如何被拆分换行。normal | break-all | keep-all*/
+    --word-break-mode: normal;
+    /*控制长度超过一行的单词是否被拆分换行。normal | break-word */
+    --overflow-wrap-mode: break-word;
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*抗锯齿渲染*/
+html {
+    -webkit-font-smoothing: antialiased;
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*背景色设置*/
+/*全局 / scope 背景色*/
+body {
+    background-color: var(--scope-bg-color);
+}
+/*文本区域, 背景颜色*/
+#write {
+    background-color: var(--scope-text-color);
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*文本域基础设置*/
+#write {
+    font-family: var(--text-font-family);
+    font-size: 1.1em;
+    color: var(--text-color);
+    /*页面文本域宽度*/
+    box-sizing: border-box;
+    margin-inline: auto;
+    max-width: var(--text-area-max-width);
+    line-height: 1.35;
+    padding-inline: 2ch;
+    word-spacing: 0;
+    letter-spacing: 0;
+    word-break: var(--word-break-mode);
+    overflow-wrap: var(--overflow-wrap-mode);
+    text-align: start;
+    margin-bottom: 20em;
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*加粗*/
+strong {
+    color: var(--strong-text-color);
+    background: var(--strong-bg-color);
+}
+
+/*标记高亮*/
+mark {
+    color: var(--mark-text-color);
+    background: var(--mark-bg-color);
+}
+
+/*斜体*/
+em {
+    color: var(--italic-text-color);
+    background: var(--italic-bg-color);
+}
+
+/*下划线*/
+u {
+    color: var(--underline-text-color);
+    background: var(--underline-bg-color);
+}
+
+/*删除线*/
+del {
+    color: var(--deleteline-text-color);
+    background: var(--deleteline-bg-color);
+}
+
+/*超链接*/
+a {
+    color: var(--primary-color);
+    text-decoration: underline solid;
+    margin: 2px;
+    border-bottom: 0;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+
+/*图片相关设置 添加投影*/
+img {
+    filter: drop-shadow(0 0 0.3em var(--img-shadow-color));
+}
+
+/*搜索命中  ctrl + f  文本背景颜色*/
+.md-search-hit {
+    background-color: var(--search-hit-bg-color);
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*行内 `code` 代码块样式设置*/
+code {
+    color: var(--code-text-color);
+    background-color: var(--code-bg-color);
+    font-family: var(--code-font-family);
+    font-size: 0.92em;
+    padding: 0.12em 0.35em;
+    border-radius: 3px;
+    margin: 2px;
+}
+
+/*多行 ```code``` 代码块样式设置*/
+.md-fences {
+    display: block;
+    background-size: 40px;
+    color: var(--code-text-color);
+    background-color: var(--code-area-bg-color);
+    font-family: var(--code-font-family);
+    font-size: 0.92em;
+    padding: 0.9em 1.1em;
+    border-radius: 3px;
+    margin: 2px;
+}
+
+
+#write .md-fences {
+    line-height: 1.3;
+    padding-inline-start: 4ch;
+}
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*header 样式设置*/
+#write :is(h1, h2, h3, h4, h5, h6) {
+    font-family: var(--header-font-family);
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 1.2em 0 0.45em;
+    color: var(--text-color);
+}
+
+#write h1 {
+    color: var(--header-text-color);
+    background-color: var(--h1-bg-color);
+    font-size: 2em;
+    text-align: center;
+    border-radius: 6px;
+    padding: 0.3em 0.5em;
+    margin-top: 0;
+}
+
+#write h2 {
+    font-size: 1.55em;
+    border-left: 0.16em solid var(--h2-bg-color);
+    padding-left: 0.45em;
+}
+
+#write :is(h3, h4, h5, h6) {
+    padding-left: 0.61em;
+    background: linear-gradient(var(--h2-bg-color), var(--h2-bg-color))
+        left 0.2em / 0.16em 1em no-repeat;
+}
+
+#write h3 {
+    color: var(--primary-color);
+    font-size: 1.3em;
+}
+
+#write h4 { font-size: 1.15em; }
+#write h5 { font-size: 1.05em; }
+#write h6 { font-size: 1em; font-weight: 500; }
+
+#write :is(h1, h2, h3, h4, h5) + :is(h2, h3, h4, h5, h6) {
+    margin-top: 0.55em;
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*table 表格设置*/
+table, th, td {
+    text-align: left;
+    min-width: 1.1em;
+    min-height: 1.1em;
+    /*font-weight: bold;*/
+    color: var(--table-text-color);
+    /*background-color: var(--base-text-bg-color);*/
+    border: 2px solid var(--table-border-color);
+    padding-left: 3px;
+}
+
+/*table表格鼠标悬停时的背景色设置*/
+th:hover, tr:hover {
+    background-color: var(--table-hover-bg-color);
+}
+/*table表格鼠标悬停时的文本色设置*/
+th:hover .td-span, tr:hover .td-span {
+    color: var(--table-hover-text-color);
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*列表样式设置*/
+#write > :is(p, ul, ol) {
+    margin-block: 1.35em;
+}
+
+#write :is(ul, ol) {
+    line-height: 1.3;
+}
+
+#write ul {
+    padding-inline-start: 2.4ch;
+}
+
+#write ol {
+    padding-inline-start: 3.5ch;
+}
+
+#write li,
+#write li > :is(ul, ol),
+#write li > p:first-child {
+    margin-block: 0;
+}
+
+#write li > p:last-child {
+    margin-bottom: 0;
+}
+
+#write ul.task-list > li,
+#write li.task-list-item {
+    list-style: none;
+}
+
+#write ul:not(.task-list) > li:not(.task-list-item)::marker {
+    content: "•\00a0";
+    color: var(--swm-color-primary);
+}
+
+#write ol > li::marker {
+    color: var(--swm-color-emphasis);
+    font-variant-numeric: tabular-nums;
+}
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*引用样式设置*/
+#write blockquote {
+    display: block;
+    font-size: 0.9em;
+    overflow: auto;
+    border-left: 3px solid var(--primary-color);
+    padding: 0.5em 0 0 1em;
+    margin-bottom: 0;
+    margin-top: 0.5em;
+    text-decoration-line: underline;
+    text-decoration-color: var(--li-underline-color);
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*TOC 目录属性设置*/
+#write .md-toc {
+    font-family: var(--toc-font-family);
+    font-size: 0.95em;
+    line-height: 1.55;
+    color: var(--toc-text-color);
+    border-left: 2px solid var(--swm-color-border);
+    padding-left: 1em;
+    margin: 1.2em 0;
+}
+
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*侧边目录栏 样式设置*/
+#typora-sidebar {
+    font-family: var(--sidebar-font-family);
+    color: var(--sidebar-text-color);
+    background-color: var(--scope-sidebar-color);
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*侧边目录栏 样式设置*/
+header {
+    background-color: var(--scope-header-color);
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*页面最上方的 打开的本文件名*/
+#title-text {
+    font-family: var(--text-font-family);
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*滚动条 Scrollbar样式设置*/
+::-webkit-scrollbar {
+    width: 0.35em;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-bg-color);
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*setting界面 样式设置*/
+#megamenu-menu-sidebar {
+    font-family: var(--setting-menu-font-family);
+    background-color: var(--setting-menu-bg-color);
+    color: var(--setting-menu-text-color);
+}
+
+/*setting导航栏 鼠标悬停样式*/
+#megamenu-menu-sidebar li a:hover {
+    background-color: var(--setting-menu-item-hover-bg-color);
+}
+
+/*setting导航栏 鼠标点击后样式*/
+#megamenu-menu-sidebar li a.active {
+    background-color: var(--setting-menu-item-active-bg-color);
+}
+
+
+/*TODO 逻辑区域分割线-------------------------------------------------------------------------------------*/
+/*偏好设置 样式设置*/
+.window .sidebar {
+    font-family: var(--preferences-menu-font-family);
+}
+
+.window .window-content {
+    font-family: var(--preferences-content-font-family);
+}

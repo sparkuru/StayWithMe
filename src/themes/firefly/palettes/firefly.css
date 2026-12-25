@@ -1,0 +1,33 @@
+@import "../../../core/colors.css";
+
+:root {
+    --swm-palette-heading-0: var(--swm-firefly-ink);
+    --swm-palette-heading-1: var(--swm-firefly-command);
+    --swm-palette-heading-2: var(--swm-color-link);
+    --swm-palette-heading-3: var(--swm-firefly-muted);
+    --swm-palette-heading-4: var(--swm-firefly-border);
+    --swm-palette-heading-5: var(--swm-firefly-code);
+    --swm-palette-heading-6: var(--swm-firefly-subtle);
+
+    --swm-palette-text-0: var(--swm-firefly-ink);
+    --swm-palette-text-1: var(--swm-firefly-surface);
+    --swm-palette-text-2: var(--swm-firefly-border);
+    --swm-palette-text-3: var(--swm-firefly-muted);
+    --swm-palette-text-4: var(--swm-firefly-warning);
+    --swm-palette-text-5: var(--swm-firefly-warning);
+    --swm-palette-text-6: var(--swm-firefly-warning);
+    --swm-palette-text-7: var(--swm-firefly-subtle);
+    --swm-palette-text-8: var(--swm-firefly-selection);
+    --swm-palette-text-9: var(--swm-firefly-highlight);
+
+    --swm-palette-surface-1: var(--swm-firefly-canvas);
+    --swm-palette-surface-2: var(--swm-firefly-subtle);
+    --swm-palette-surface-3: var(--swm-firefly-canvas);
+    --swm-palette-surface-4: var(--swm-firefly-subtle);
+    --swm-palette-surface-5: var(--swm-firefly-surface);
+
+    --swm-color-heading-1: var(--swm-firefly-subtle);
+    --swm-color-code-text: var(--swm-color-primary);
+    --swm-color-code-background: var(--swm-firefly-code);
+    --swm-color-table-hover: var(--swm-firefly-subtle);
+}

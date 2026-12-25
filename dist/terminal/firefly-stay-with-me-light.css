@@ -1,0 +1,32 @@
+.terminal-root[data-terminal-theme='firefly'][data-terminal-palette='firefly-stay-with-me-light'] {
+    --terminal-theme-label: "StayWithMe 浅色";
+    --terminal-color-scheme: light;
+    --terminal-color-canvas: #F4F0EA;
+    --terminal-color-surface: #F4F0EA;
+    --terminal-color-surface-subtle: #DFD6E0;
+    --terminal-color-code-surface: #E4DAE7;
+    --terminal-color-text: #29243D;
+    --terminal-color-muted: #75628F;
+    --terminal-color-command: #51446F;
+    --terminal-color-command-fill: #51446F;
+    --terminal-color-on-command: #F4F0EA;
+    --terminal-color-link: #51446F;
+    --terminal-color-warning: #782D46;
+    --terminal-color-warning-fill: #782D46;
+    --terminal-color-on-warning: #F4F0EA;
+    --terminal-color-marker: #51446F;
+    --terminal-color-marker-border: #568c87;
+    --terminal-color-error: #a94612;
+    --terminal-color-error-border: #d95f18;
+    --terminal-color-border: #B9B9C2;
+    --terminal-color-focus: #876700;
+    --terminal-color-highlight: #EAD0D6;
+    --terminal-color-selection: #AC98C8;
+    --terminal-color-shadow: #2534401f;
+    --terminal-color-ambient-slate: #616c8c17;
+    --terminal-color-ambient-teal: #568c8714;
+}
+
+.terminal-root[data-terminal-palette='firefly-stay-with-me-light'] .astro-code span[style*='--shiki-light'] {
+    color: color-mix(in srgb, var(--shiki-light) 65%, var(--terminal-color-text));
+}

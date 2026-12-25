@@ -1,0 +1,32 @@
+.terminal-root[data-terminal-theme='firefly'][data-terminal-palette='firefly-dark'] {
+    --terminal-theme-label: "深色";
+    --terminal-color-scheme: dark;
+    --terminal-color-canvas: #111923;
+    --terminal-color-surface: #18232e;
+    --terminal-color-surface-subtle: #22313d;
+    --terminal-color-code-surface: #192531;
+    --terminal-color-text: #e1e8df;
+    --terminal-color-muted: #a5b5b3;
+    --terminal-color-command: #b2d59b;
+    --terminal-color-command-fill: #b2d59b;
+    --terminal-color-on-command: #111923;
+    --terminal-color-link: #86aaa5;
+    --terminal-color-warning: #f2de79;
+    --terminal-color-warning-fill: #f2de79;
+    --terminal-color-on-warning: #111923;
+    --terminal-color-marker: #86aaa5;
+    --terminal-color-marker-border: #568c87;
+    --terminal-color-error: #e88749;
+    --terminal-color-error-border: #d95f18;
+    --terminal-color-border: #7886a2;
+    --terminal-color-focus: #f2de79;
+    --terminal-color-highlight: #f2de7947;
+    --terminal-color-selection: #7886a2;
+    --terminal-color-shadow: #00000059;
+    --terminal-color-ambient-slate: #616c8c2e;
+    --terminal-color-ambient-teal: #568c871c;
+}
+
+.terminal-root[data-terminal-palette='firefly-dark'] .astro-code span[style*='--shiki-dark'] {
+    color: color-mix(in srgb, var(--shiki-dark) 75%, var(--terminal-color-text));
+}

@@ -1,0 +1,78 @@
+/* Semantic colors are shared by every platform adapter. */
+:root {
+    --swm-color-primary: var(--swm-palette-heading-1);
+    --swm-color-canvas: var(--swm-palette-surface-3);
+    --swm-color-surface: var(--swm-palette-surface-5);
+    --swm-color-sidebar: var(--swm-palette-surface-1);
+    --swm-color-header-surface: var(--swm-palette-surface-2);
+    --swm-color-foreground: var(--swm-palette-text-0);
+    --swm-color-background: var(--swm-palette-text-1);
+    --swm-color-border: var(--swm-palette-text-2);
+    --swm-color-muted: var(--swm-palette-text-3);
+    --swm-color-emphasis: var(--swm-palette-text-6);
+    --swm-color-underline: var(--swm-palette-text-7);
+    --swm-color-selection: var(--swm-palette-text-8);
+    --swm-color-highlight: var(--swm-palette-text-9);
+    --swm-color-heading-text: var(--swm-palette-heading-0);
+    --swm-color-heading-1: var(--swm-palette-heading-1);
+    --swm-color-heading-2: var(--swm-palette-heading-2);
+    --swm-color-heading-3: var(--swm-palette-heading-3);
+    --swm-color-heading-4: var(--swm-palette-heading-4);
+    --swm-color-heading-5: var(--swm-palette-heading-5);
+    --swm-color-heading-6: var(--swm-palette-heading-6);
+    --swm-color-code-text: var(--swm-color-foreground);
+    --swm-color-code-background: var(--swm-color-border);
+    --swm-color-code-block-background: var(--swm-color-code-background);
+    --swm-color-table-hover: var(--swm-color-heading-2);
+}
+
+
+:root {
+    --swm-palette-heading-0: var(--swm-firefly-ink);
+    --swm-palette-heading-1: var(--swm-firefly-command);
+    --swm-palette-heading-2: var(--swm-color-link);
+    --swm-palette-heading-3: var(--swm-firefly-muted);
+    --swm-palette-heading-4: var(--swm-firefly-border);
+    --swm-palette-heading-5: var(--swm-firefly-code);
+    --swm-palette-heading-6: var(--swm-firefly-subtle);
+
+    --swm-palette-text-0: var(--swm-firefly-ink);
+    --swm-palette-text-1: var(--swm-firefly-surface);
+    --swm-palette-text-2: var(--swm-firefly-border);
+    --swm-palette-text-3: var(--swm-firefly-muted);
+    --swm-palette-text-4: var(--swm-firefly-warning);
+    --swm-palette-text-5: var(--swm-firefly-warning);
+    --swm-palette-text-6: var(--swm-firefly-warning);
+    --swm-palette-text-7: var(--swm-firefly-subtle);
+    --swm-palette-text-8: var(--swm-firefly-selection);
+    --swm-palette-text-9: var(--swm-firefly-highlight);
+
+    --swm-palette-surface-1: var(--swm-firefly-canvas);
+    --swm-palette-surface-2: var(--swm-firefly-subtle);
+    --swm-palette-surface-3: var(--swm-firefly-canvas);
+    --swm-palette-surface-4: var(--swm-firefly-subtle);
+    --swm-palette-surface-5: var(--swm-firefly-surface);
+
+    --swm-color-heading-1: var(--swm-firefly-subtle);
+    --swm-color-code-text: var(--swm-color-primary);
+    --swm-color-code-background: var(--swm-firefly-code);
+    --swm-color-table-hover: var(--swm-firefly-subtle);
+}
+
+
+:root {
+    --swm-firefly-scheme: light;
+    --swm-firefly-canvas: #f7f9f6;
+    --swm-firefly-surface: #fff;
+    --swm-firefly-subtle: #edf2ef;
+    --swm-firefly-code: #e8eeec;
+    --swm-firefly-ink: #24313c;
+    --swm-firefly-muted: #52606b;
+    --swm-firefly-command: #315f42;
+    --swm-color-link: #286d68;
+    --swm-firefly-warning: #785d00;
+    --swm-firefly-border: #616c8c;
+    --swm-firefly-highlight: #f2de7973;
+    --swm-firefly-selection: var(--swm-firefly-highlight);
+    --swm-firefly-selected-text: var(--swm-firefly-ink);
+}

@@ -1,19 +1,35 @@
 # StayWithMe
 
-个人自用主题仓库
+个人自用主题仓库，提供 StayWithMe 和 Firefly 两套深浅配色。
 
-直接打开 [网页示例](examples/web/index.html) 预览.
+- [安装 Typora 主题](#typora) · 克隆后直接复制 [dist/typora/](dist/typora/)，无需 Node.js。
+- [独立复用色板](#独立复用色板) · 只取 CSS 变量，也可以[单独复用正文排版](#复用局部排版)。
+- [通过 npm 使用](#npm) · 在项目中导入色板、Web Markdown 或终端样式。
+- [接入 Firefly](docs/firefly.md) · 从本地目录、Git、`.tgz` 或 npm 导入四套终端配色和两套文章主题。Firefly 只读取 `schemaVersion` 为 `2` 的 [dist/firefly/firefly.theme.json](dist/firefly/firefly.theme.json) 及其声明的 [dist/firefly/themes/](dist/firefly/themes/) 下的 JSON。
 
-## usage
+## Typora
 
-将 `css/stay-with-me/core/` 和需要的 `css/stay-with-me/palettes/` 配色目录按原相对路径加入项目, 然后引入该配色. 
+克隆后直接打开 [Typora 主题示例](examples/web/index.html) 预览。
 
-每个配色文件都会引入共用语义变量; 
+1. 在 Typora 中打开「主题 → 打开主题文件夹」。
+2. 从 `dist/typora/` 复制所需文件。将配色目录和入口文件并排放在主题目录根层，保留目录内部结构。
 
-它们只定义 CSS 自定义属性, 不会设置 HTML 元素的样式, 也不依赖字体或产品适配层. 
+   | 主题 | 复制内容 |
+   | --- | --- |
+   | StayWithMe | `stay-with-me/` 和所需的 `stay-with-me-light.css`、`stay-with-me-dark.css` |
+   | Firefly | `firefly/` 和所需的 `firefly-light.css`、`firefly-dark.css` |
+   | 打印版 | 只需 `stay-with-me-print.css` |
+
+3. 重启 Typora，在主题菜单中选择主题，打开[预览文档](examples/staywithme-preview.md)查看效果。
+
+npm 包的 `dist/typora/` 中也有这些文件。正文、目录和侧栏使用系统界面字体，标题优先使用系统衬线字体，代码使用系统等宽字体。
+
+## 独立复用色板
+
+克隆后直接从 `dist/palettes/<主题族>/` 复制所需的单个 CSS 文件。以下示例将 StayWithMe 的 `dark.css` 放在当前样式表旁。
 
 ```css
-@import "./stay-with-me/palettes/dark/colors.css";
+@import "./dark.css";
 
 .card {
     color: var(--swm-color-foreground);
@@ -27,38 +43,69 @@
 }
 ```
 
-配色作用于 `:root`, 一次引入一套即可. 
+每套配色已包含[共用语义变量](src/core/colors.css)，只在 `:root` 定义自定义属性，不设置元素样式，也不依赖字体或产品适配层。一次引入一套即可。
 
-常用变量包括完整列表见 [`core/colors.css`](css/stay-with-me/core/colors.css). 
+## npm
 
-## Typora
+在仓库根目录运行 `npm pack`，再在使用方项目中用 `npm install` 安装生成的本地 `.tgz` 文件。以下入口相对于 `@wkyuu/stay-with-me/`，需要项目支持包导入。
 
-1. 在 Typora 中打开「主题 → 打开主题文件夹」. 
-2. 安装 StayWithMe 时，将 `css/stay-with-me/` 文件夹和需要的 `stay-with-me-*.css` 文件并排放在主题目录根层. 
-3. 重启 Typora, 在主题菜单中选择对应的主题.
+| 包内入口 | 用途 |
+| --- | --- |
+| `stay-with-me/light.css`、`stay-with-me/dark.css` | StayWithMe 全局变量 |
+| `firefly/light.css`、`firefly/dark.css` | Firefly 全局变量 |
+| `markdown/prose.css` | 仅为 `[data-swm-prose]` 添加标题竖线、列表和引用样式 |
+| `web/markdown.css` | 仅作用于指定的文章容器 |
+| `terminal/firefly-{light,dark}.css` | Firefly 终端配色 |
+| `terminal/firefly-stay-with-me-{light,dark}.css` | StayWithMe 终端配色 |
 
-可用 [预览文档](examples/staywithme-preview.md) 查看效果. 
+### Web Markdown
 
-正文、目录和侧栏使用系统界面字体，标题优先使用系统衬线字体，代码使用系统等宽字体. 
+```css
+@import "@wkyuu/stay-with-me/web/markdown.css";
+```
 
-## extension
+```html
+<article data-article-content data-content-theme="stay-with-me">
+    <h2>采集记录</h2>
+    <p>正文</p>
+</article>
+<article data-article-content data-content-theme="firefly" data-swm-scheme="dark">
+    <h2>深色文章</h2>
+</article>
+```
 
-### 新增配色
+样式面向已经渲染的 HTML，使用原生 CSS 嵌套。普通静态站点也可以直接加载 `dist/web/markdown.css`。
+使用文章入口时无需额外加载全局色板。
 
-复制 `palettes/` 下的一套方案到新目录, 保留对 `core/colors.css` 的相对引用, 修改色板值及需要覆盖的语义变量. 
+克隆后直接打开 [Web 排版预览](examples/web/markdown.html) 并排比较两套主题的深浅配色。
 
-### 新增产品适配
+### 复用局部排版
 
-在 `adapters/` 下建立产品目录, 只引用需要的配色和 `--swm-color-*` 变量, 再实现该产品自己的选择器和入口. 
+已有正文样式时，可单独加载 `dist/markdown/prose.css`，无需 Firefly 或完整 Web 入口。
 
-不要让产品专用选择器进入 `core/` 或 `palettes/`. 
+```css
+@import "@wkyuu/stay-with-me/markdown/prose.css";
+```
 
-### 新增 Typora 变体
+```html
+<section data-swm-prose>
+    <h2>采集记录</h2>
+    <ul><li>检查电量</li></ul>
+</section>
+```
 
-在 `adapters/typora/variants/` 下建立目录, 放置与共用样式不同的字体或排版; 
+默认沿用文字颜色。可加载一套全局色板，或在容器上设置优先级更高的 `--article-content-accent` 和 `--article-content-link`。有序列表保留编号。完整 Web 入口已包含这些规则。
 
-新建入口时先引入共用样式, 再引入变体覆盖. 配色与排版变体可以分别选择. 
+## 维护主题
 
-## refer
+修改 [src/](src/) 后运行 `npm run build`。全量构建会自动更新 [package.json](package.json) 的 `files` 清单。将清单变更和[六个平台目录](docs/architecture.md)中的产物与源码一起提交。Git 忽略 `dist/release/` 和字体文件。
 
-1.   [AWESOME-DESIGN-MD](https://github.com/VoltAgent/awesome-design-md.git)
+新增主题族后，可通过 `@wkyuu/stay-with-me/<id>/light.css` 或 `dark.css` 导入色板，无需手改包配置或测试。Firefly 平台只读 JSON，名为 `firefly` 的配色也可独立用于 Typora 和 Web。
+
+- [架构与交付文件](docs/architecture.md)
+- [新增主题、配色和适配器](docs/authoring.md)
+- [Dispatcher 构建、校验和测试](docs/dispatcher.md)
+
+## 参考
+
+[AWESOME-DESIGN-MD](https://github.com/VoltAgent/awesome-design-md.git)
